@@ -335,3 +335,20 @@
   opacity: 0.4;
   background: var(--color-border-light-2);
 }
+
+/* DialogV2 lives outside the GM panel shell. Supply its own theme tokens. */
+:is(.sgmp-modal-body,.sgmp-sound-settings-form,.sgmp-playlists-modal) { --sgmp-accent:#d8a74f; --sgmp-border:rgba(224,200,160,.22); --sgmp-surface-alt:#20252e; color:#f3ede0; }
+.sgmp-sound-settings-form .sgmp-form-group { background:linear-gradient(145deg,#252a32,#161a22); border:1px solid var(--sgmp-border); border-radius:7px; padding:4px 7px; }
+.sgmp-sound-settings-form .sgmp-settings-summary { background:linear-gradient(145deg,#3b3123,#23221e); border-color:#806437; }
+.sgmp-sound-settings-form :is(.sgmp-form-hint,.sgmp-summary-item) { color:#b7ad9e;font-size:10px; }
+.sgmp-sound-settings-form .sgmp-preset-chip { background:#20252e; border-color:#68583f; color:#e5d7bd; font-size:10px; }
+.sgmp-sound-settings-form .sgmp-range-row input[type="range"] { accent-color:#d8a74f; }
+.sgmp-playlists-modal .sgmp-playlist-row { background:linear-gradient(145deg,#252b34,#151920); border-color:var(--sgmp-border); }
+.sgmp-playlists-modal .sgmp-playlist-row--active { background:linear-gradient(145deg,#493922,#28251f); border-color:#b08a4d; }
+.sgmp-playlists-modal .sgmp-playlist-row-name { color:#f3ede0; }
+.sgmp-playlists-modal .sgmp-playlist-row-count { color:#b7ad9e; }
+:is(.sgmp-sound-settings-form,.sgmp-playlists-modal) :is(button,input,select):focus-visible { outline:2px solid #d8a74f; outline-offset:1px; }
+@media(prefers-reduced-motion:reduce) { :is(.sgmp-sound-settings-form,.sgmp-playlists-modal) :is(button,input,select,.sgmp-playlist-row) { transition:none; } }
+
+/* Keep the longest settings dialog within the viewport, with native footer accessible. */
+.sgmp-sound-settings-form { min-height:0; max-height:calc(100vh - 150px); overflow-y:auto; gap:0.45rem; scrollbar-width:thin; scrollbar-color:#927340 transparent; }

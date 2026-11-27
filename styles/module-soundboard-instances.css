@@ -396,3 +396,13 @@
   margin: 0.25rem 0 0;
   padding: 0;
 }
+
+.simone-gm-panel-app [data-tab="soundboards"] .sgmp-sound-row-expanded { background:#10141b; border-color:#4b4539; border-radius:0 0 7px 7px; }
+.simone-gm-panel-app [data-tab="soundboards"] .sgmp-expanded-instance-row { background:linear-gradient(145deg,#242a32,#171b23); border-color:#504737; font-size:10px; }
+.simone-gm-panel-app [data-tab="soundboards"] .sgmp-expanded-instance-row.is-ambient { border-left-color:#70ac8b; }
+.simone-gm-panel-app [data-tab="soundboards"] .sgmp-expanded-token-btn { color:#e6c68b; font-size:10px; }
+.simone-gm-panel-app [data-tab="soundboards"] :is(.sgmp-expanded-mass-btn,.sgmp-expanded-instance-btn) { background:#242932; border-color:#5b503f; color:#e4dacb; }
+.simone-gm-panel-app [data-tab="soundboards"] .sgmp-expanded-instance-btn--stop:hover { color:#ffb4ac; background:#472c2d; border-color:#a76560; }
+.sgmp-active-instances { --sgmp-accent:#d8a74f; --sgmp-border:rgba(224,200,160,.22); }
+.sgmp-active-instances .sgmp-instance-row { background:linear-gradient(145deg,#252b34,#151920); }
+.sgmp-active-instances button:focus-visible { outline:2px solid #d8a74f;outline-offset:1px; }

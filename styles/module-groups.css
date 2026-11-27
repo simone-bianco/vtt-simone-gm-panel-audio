@@ -424,3 +424,16 @@
   color: #f48c8c;
   background: rgba(220, 66, 66, 0.1);
 }
+
+/* Audio groups only; unrelated GM Groups module retains its own stylesheet. */
+.simone-gm-panel-app [data-tab="soundboards"] .sgmp-group-row:not(.is-dragging):not(.is-drop-before):not(.is-drop-after) { border-color:#594b36; border-left-color:#b08a4d; border-radius:8px; background:linear-gradient(145deg,#25262a,#171a21); }
+.simone-gm-panel-app [data-tab="soundboards"] .sgmp-group-row.is-expanded:not(.is-dragging):not(.is-drop-before):not(.is-drop-after) { border-color:#a48149; box-shadow:inset 2px 0 #d8a74f; }
+.simone-gm-panel-app [data-tab="soundboards"] .sgmp-group-row-name { color:#f3ede0;font-size:11px; }
+.simone-gm-panel-app [data-tab="soundboards"] :is(.sgmp-group-row-info,.sgmp-group-member-subtitle) { color:#b7ad9e;font-size:9px; }
+.simone-gm-panel-app [data-tab="soundboards"] .sgmp-group-member-name { color:#d8d1c5;font-size:10px; }
+.simone-gm-panel-app [data-tab="soundboards"] .sgmp-group-runtime { background:#10141b; border-color:#554832; border-radius:0 6px 6px 0; }
+.simone-gm-panel-app [data-tab="soundboards"] .sgmp-group-runtime-actions { flex-wrap:wrap; }
+.simone-gm-panel-app [data-tab="soundboards"] .sgmp-selection-bar { background:linear-gradient(#3d3222,#26221d); border-color:#806437; border-radius:6px; }
+.simone-gm-panel-app [data-tab="soundboards"] .sgmp-selection-count { color:#f3d9a3;font-size:10px; }
+.simone-gm-panel-app [data-tab="soundboards"] .sgmp-group-session-chip.is-playing { background:#1b3329; border-color:#507c60; }
+.simone-gm-panel-app [data-tab="soundboards"] .sgmp-group-session-chip.is-paused { background:#362b1e; border-color:#8a693b; }
